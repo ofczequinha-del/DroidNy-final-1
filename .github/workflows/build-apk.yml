@@ -90,7 +90,7 @@ jobs:
         working-directory: droidny-main
         run: |
           mkdir -p assets
-          cp ../1795733716016.png assets/1795733716016.png
+          cp ../icon.png assets/icon.png
           bun add -d @capacitor/assets
           npx @capacitor/assets generate --android --iconBackgroundColor '#ffffff' --iconBackgroundColorDark '#ffffff'
 
