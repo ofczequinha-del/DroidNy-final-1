@@ -86,6 +86,14 @@ jobs:
         working-directory: droidny-main
         run: bunx cap add android
 
+      - name: Gerar ícones do app
+        working-directory: droidny-main
+        run: |
+          mkdir -p assets
+          cp ../1795733716016.png assets/1795733716016.png
+          bun add -d @capacitor/assets
+          npx @capacitor/assets generate --android --iconBackgroundColor '#ffffff' --iconBackgroundColorDark '#ffffff'
+
       - name: Sincronizar arquivos web
         working-directory: droidny-main
         run: bunx cap sync android
